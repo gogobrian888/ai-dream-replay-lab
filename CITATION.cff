@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software or reproduce these experiments, please cite both the software archive and the companion working paper."
+type: software
+title: "ai-dream-replay-lab: Reproducible Sequential-Learning, Sleep-like Replay Dose-Response, Orthogonal Pruning & Rhythmic Consolidation Simulator (SW-06)"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: MIT
+doi: "10.5281/zenodo.25716465"
+repository-code: "https://github.com/gogobrian888/ai-dream-replay-lab"
+authors:
+  - family-names: "Chen"
+    given-names: "Cheng-An"
+    orcid: "https://orcid.org/0009-0001-7776-8742"
+    email: "gogobrian888@gmail.com"
+keywords:
+  - "AI Dreaming"
+  - "Catastrophic Forgetting"
+  - "Experience Replay"
+  - "Sleep-like Replay"
+  - "Continual Learning"
+  - "Brier Score Calibration"
+  - "Signal-Noise Task Relativity"
+preferred-citation:
+  type: article
+  title: "Do AI Systems Dream? A Three-Layer Analysis of Sleep-like Replay Algorithms, from Wake-Sleep and Experience Replay to Sleep-Time Compute and Calibration"
+  authors:
+    - family-names: "Chen"
+      given-names: "Cheng-An"
+      orcid: "https://orcid.org/0009-0001-7776-8742"
+  year: 2026
+  doi: "10.5281/zenodo.25716463"
+  publisher:
+    name: "Zenodo"
+references:
+  - type: article
+    title: "AI 會做夢嗎？把「夢」拆成三層之後：從醒睡演算法、經驗重播到離線思考與校正之機制分析"
+    authors:
+      - family-names: "Chen"
+        given-names: "Cheng-An"
+        orcid: "https://orcid.org/0009-0001-7776-8742"
+    year: 2026
+    doi: "10.5281/zenodo.25716448"
+    publisher:
+      name: "Zenodo"

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" style="background:#FFFFFF;font-family:'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;">
+<defs><filter id="sh" x="-4%" y="-4%" width="108%" height="112%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/></filter></defs>
+<text x="480" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">圖 1｜「AI 會做夢嗎？」三層拆解架構與訊號—雜訊雙面機制</text>
+<text x="480" y="56" text-anchor="middle" font-size="12" fill="#475569">剝離體驗層的意識爭論，對齊功能層的離線重播機制與設計層的工程演算法庫</text>
+<rect x="34" y="76" width="892" height="96" rx="10" fill="#FDF2F2" stroke="#C53030" stroke-width="1.5" filter="url(#sh)"/>
+<rect x="34" y="76" width="8" height="96" rx="3" fill="#C53030"/>
+<text x="58" y="103" font-size="14.5" font-weight="700" fill="#0F172A">第一層：體驗層（Experience）</text>
+<text x="908" y="103" text-anchor="end" font-size="13" font-weight="700" fill="#9B2C2C">結論：NO（目前無證據，且屬不可證偽邊界）</text>
+<text x="58" y="130" font-size="12" fill="#334155">• LLM 在工作階段間無連續狀態，缺乏生物睡眠架構與現象意識證據</text>
+<text x="58" y="154" font-size="12" fill="#334155">• 幻覺（Confabulation）雖無外部輸入卻屬評測獎勵猜測之失敗模式，非夢</text>
+<rect x="34" y="186" width="892" height="96" rx="10" fill="#EBF8FF" stroke="#2B6CB0" stroke-width="1.5" filter="url(#sh)"/>
+<rect x="34" y="186" width="8" height="96" rx="3" fill="#2B6CB0"/>
+<text x="58" y="213" font-size="14.5" font-weight="700" fill="#0F172A">第二層：功能層（Function）</text>
+<text x="908" y="213" text-anchor="end" font-size="13" font-weight="700" fill="#1E4E79">結論：YES（1995 至今已有實證有效之離線重播）</text>
+<text x="58" y="240" font-size="12" fill="#334155">• Wake-Sleep（1995）、Experience Replay（1992/2015）、World Models（2018）</text>
+<text x="58" y="264" font-size="12" fill="#334155">• 睡眠式重播 SRC（Tadros 2022 抗遺忘；Delanois 2026 改善 Brier 校正）</text>
+<rect x="34" y="296" width="892" height="96" rx="10" fill="#F0FFF4" stroke="#2F855A" stroke-width="1.5" filter="url(#sh)"/>
+<rect x="34" y="296" width="8" height="96" rx="3" fill="#2F855A"/>
+<text x="58" y="323" font-size="14.5" font-weight="700" fill="#0F172A">第三層：設計層（Design）</text>
+<text x="908" y="323" text-anchor="end" font-size="13" font-weight="700" fill="#22543D">結論：YES（「夢」是可借用的系統設計演算法庫）</text>
+<text x="58" y="350" font-size="12" fill="#334155">• 週期性離線固化（Train / Sleep 節奏交替）＋ Sleep-time Compute 離線預運算</text>
+<text x="58" y="374" font-size="12" fill="#334155">• 拒答友善評測（Penalize Confident Errors）＋ 地端離峰 GPU 排程治理</text>
+<rect x="34" y="412" width="892" height="108" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="480" y="436" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1E293B">底層第一性原理：訊號與雜訊的任務相對性（Signal-Noise Task Relativity）</text>
+<rect x="52" y="448" width="414" height="58" rx="7" fill="#ECFDF5" stroke="#34D399" stroke-width="1.2"/>
+<text x="66" y="469" font-size="12.5" font-weight="700" fill="#065F46">解藥（Cure）：離線重播／做夢</text>
+<text x="66" y="490" font-size="11" fill="#1E293B">無外部輸入時以內部重播撈回舊訊號，抵抗新任務將舊維度視為雜訊修剪</text>
+<rect x="494" y="448" width="414" height="58" rx="7" fill="#FEF2F2" stroke="#F87171" stroke-width="1.2"/>
+<text x="508" y="469" font-size="12.5" font-weight="700" fill="#991B1B">病症（Disease）：幻覺／說夢話</text>
+<text x="508" y="490" font-size="11" fill="#1E293B">訓練資料僅出現一次之事實（Singleton）統計上等同雜訊，被評測逼迫自信編造</text>
+</svg>

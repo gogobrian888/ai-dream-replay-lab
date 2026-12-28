@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-dream-replay-lab"
+version = "1.0.0"
+description = "Reproducible simulation engine, 12-assertion deterministic referee, and bilingual figure generator for sequential learning, sleep-like replay dose-response, orthogonal weight-pruning dynamics, and rhythmic wake-sleep consolidation (SW-06)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Cheng-An Chen", email = "gogobrian888@gmail.com" }
+]
+keywords = [
+  "catastrophic-forgetting",
+  "experience-replay",
+  "continual-learning",
+  "sleep-replay-consolidation",
+  "calibration",
+  "brier-score",
+  "ai-dreaming"
+]
+dependencies = [
+  "numpy>=1.24"
+]
+
+[project.urls]
+Homepage = "https://github.com/gogobrian888/ai-dream-replay-lab"
+Repository = "https://github.com/gogobrian888/ai-dream-replay-lab"
+"Zenodo Software DOI" = "https://doi.org/10.5281/zenodo.25716465"
+"English Working Paper" = "https://doi.org/10.5281/zenodo.25716463"
+"Chinese Working Paper" = "https://doi.org/10.5281/zenodo.25716448"
+
+[project.scripts]
+ai-dream-lab = "ai_dream_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

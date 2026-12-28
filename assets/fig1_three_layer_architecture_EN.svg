@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" style="background:#FFFFFF;font-family:'Inter', 'Helvetica Neue', Arial, sans-serif;">
+<defs><filter id="sh" x="-4%" y="-4%" width="108%" height="112%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/></filter></defs>
+<text x="480" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Figure 1. Three-Layer Analytical Architecture and Signal-Noise Duality</text>
+<text x="480" y="56" text-anchor="middle" font-size="12" fill="#475569">Disentangling phenomenal experience from verifiable offline replay functions and borrowable engineering designs</text>
+<rect x="34" y="76" width="892" height="96" rx="10" fill="#FDF2F2" stroke="#C53030" stroke-width="1.5" filter="url(#sh)"/>
+<rect x="34" y="76" width="8" height="96" rx="3" fill="#C53030"/>
+<text x="58" y="103" font-size="14.5" font-weight="700" fill="#0F172A">Layer 1: Experience</text>
+<text x="908" y="103" text-anchor="end" font-size="13" font-weight="700" fill="#9B2C2C">Answer: NO (No evidence; unfalsifiable boundary)</text>
+<text x="58" y="130" font-size="12" fill="#334155">• Stateless LLMs lack sleep architecture, continuous inter-session state, and phenomenal evidence</text>
+<text x="58" y="154" font-size="12" fill="#334155">• Hallucination (confabulation) mimics unprompted generation but is an incentive-shaped failure mode</text>
+<rect x="34" y="186" width="892" height="96" rx="10" fill="#EBF8FF" stroke="#2B6CB0" stroke-width="1.5" filter="url(#sh)"/>
+<rect x="34" y="186" width="8" height="96" rx="3" fill="#2B6CB0"/>
+<text x="58" y="213" font-size="14.5" font-weight="700" fill="#0F172A">Layer 2: Function</text>
+<text x="908" y="213" text-anchor="end" font-size="13" font-weight="700" fill="#1E4E79">Answer: YES (Verified offline replay mechanisms since 1995)</text>
+<text x="58" y="240" font-size="12" fill="#334155">• Wake-Sleep (1995), Experience Replay (1992/2015), Deep Generative Replay (2017), World Models (2018)</text>
+<text x="58" y="264" font-size="12" fill="#334155">• Sleep Replay Consolidation: anti-forgetting (Tadros et al., 2022) &amp; post-training calibration (Delanois et al., 2026)</text>
+<rect x="34" y="296" width="892" height="96" rx="10" fill="#F0FFF4" stroke="#2F855A" stroke-width="1.5" filter="url(#sh)"/>
+<rect x="34" y="296" width="8" height="96" rx="3" fill="#2F855A"/>
+<text x="58" y="323" font-size="14.5" font-weight="700" fill="#0F172A">Layer 3: Design</text>
+<text x="908" y="323" text-anchor="end" font-size="13" font-weight="700" fill="#22543D">Answer: YES (Dreaming as a borrowable algorithm library)</text>
+<text x="58" y="350" font-size="12" fill="#334155">• Rhythmic wake-sleep consolidation cycles &amp; offline Sleep-time Compute pre-computation (Lin et al., 2025)</text>
+<text x="58" y="374" font-size="12" fill="#334155">• Abstention-aware evaluation (Kalai et al., 2025) &amp; off-peak local GPU scheduling economics</text>
+<rect x="34" y="412" width="892" height="108" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="480" y="436" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1E293B">First-Principles Mechanism: Task-Relative Signal-Noise Separation</text>
+<rect x="52" y="448" width="414" height="58" rx="7" fill="#ECFDF5" stroke="#34D399" stroke-width="1.2"/>
+<text x="66" y="469" font-size="12.5" font-weight="700" fill="#065F46">Cure: Offline Generative Replay (Dreaming)</text>
+<text x="66" y="490" font-size="11" fill="#1E293B">Replays stored or internal traces offline so new-task updates do not prune old features as noise</text>
+<rect x="494" y="448" width="414" height="58" rx="7" fill="#FEF2F2" stroke="#F87171" stroke-width="1.2"/>
+<text x="508" y="469" font-size="12.5" font-weight="700" fill="#991B1B">Disease: Singleton Confabulation (Hallucination)</text>
+<text x="508" y="490" font-size="11" fill="#1E293B">Facts seen once (singletons) are statistically indistinguishable from noise; binary grading rewards guessing</text>
+</svg>

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" width="980" height="460" style="background:#FFFFFF;font-family:'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;">
+<text x="490" y="30" text-anchor="middle" font-size="16.5" font-weight="700" fill="#0F172A">圖 2｜重播緩衝區劑量效應：穩定度—可塑性權衡與舊任務機率校正（20 隨機種子）</text>
+<text x="270.0" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#1E293B">(a) 舊任務留存率 vs. 新任務準確率（重疊與不重疊特徵）</text>
+<rect x="72.0" y="75.0" width="396.0" height="270.0" fill="#FAFBFD" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="72.0" y1="335.0" x2="468.0" y2="335.0" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="64.0" y="339.0" text-anchor="end" font-size="10.5" fill="#475569">0.50</text>
+<line x1="72.0" y1="285.0" x2="468.0" y2="285.0" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="64.0" y="289.0" text-anchor="end" font-size="10.5" fill="#475569">0.60</text>
+<line x1="72.0" y1="235.0" x2="468.0" y2="235.0" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="64.0" y="239.0" text-anchor="end" font-size="10.5" fill="#475569">0.70</text>
+<line x1="72.0" y1="185.0" x2="468.0" y2="185.0" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="64.0" y="189.0" text-anchor="end" font-size="10.5" fill="#475569">0.80</text>
+<line x1="72.0" y1="135.0" x2="468.0" y2="135.0" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="64.0" y="139.0" text-anchor="end" font-size="10.5" fill="#475569">0.90</text>
+<line x1="72.0" y1="85.0" x2="468.0" y2="85.0" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="64.0" y="89.0" text-anchor="end" font-size="10.5" fill="#475569">1.00</text>
+<line x1="72.0" y1="75.0" x2="72.0" y2="345.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="72.0" y="362.0" text-anchor="middle" font-size="10.5" fill="#475569">0</text>
+<line x1="171.0" y1="75.0" x2="171.0" y2="345.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="171.0" y="362.0" text-anchor="middle" font-size="10.5" fill="#475569">500</text>
+<line x1="270.0" y1="75.0" x2="270.0" y2="345.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="270.0" y="362.0" text-anchor="middle" font-size="10.5" fill="#475569">1000</text>
+<line x1="369.0" y1="75.0" x2="369.0" y2="345.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="369.0" y="362.0" text-anchor="middle" font-size="10.5" fill="#475569">1500</text>
+<line x1="468.0" y1="75.0" x2="468.0" y2="345.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="468.0" y="362.0" text-anchor="middle" font-size="10.5" fill="#475569">2000</text>
+<text x="270.0" y="383.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">重播緩衝區樣本數（Replay Buffer Size）</text>
+<text x="20" y="210.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155" transform="rotate(-90 20 210.0)">測試準確率（Test Accuracy）</text>
+<line x1="72.0" y1="202.8" x2="468.0" y2="202.8" stroke="#64748B" stroke-width="1.3" stroke-dasharray="5,4"/>
+<polygon points="72.0,288.9 91.8,288.5 121.5,279.6 171.0,256.5 270.0,221.8 369.0,201.8 468.0,177.2 468.0,217.4 369.0,250.1 270.0,279.2 171.0,318.8 121.5,344.8 91.8,345.0 72.0,345.0" fill="#1D4ED8" fill-opacity="0.12"/>
+<polyline points="72.0,321.2 91.8,320.8 121.5,312.2 171.0,287.6 270.0,250.5 369.0,226.0 468.0,197.3" fill="none" stroke="#1D4ED8" stroke-width="2.3"/>
+<circle cx="72.0" cy="321.2" r="3.8" fill="#1D4ED8" stroke="#FFF" stroke-width="1"/>
+<circle cx="91.8" cy="320.8" r="3.8" fill="#1D4ED8" stroke="#FFF" stroke-width="1"/>
+<circle cx="121.5" cy="312.2" r="3.8" fill="#1D4ED8" stroke="#FFF" stroke-width="1"/>
+<circle cx="171.0" cy="287.6" r="3.8" fill="#1D4ED8" stroke="#FFF" stroke-width="1"/>
+<circle cx="270.0" cy="250.5" r="3.8" fill="#1D4ED8" stroke="#FFF" stroke-width="1"/>
+<circle cx="369.0" cy="226.0" r="3.8" fill="#1D4ED8" stroke="#FFF" stroke-width="1"/>
+<circle cx="468.0" cy="197.3" r="3.8" fill="#1D4ED8" stroke="#FFF" stroke-width="1"/>
+<polygon points="72.0,85.0 91.8,84.9 121.5,87.9 171.0,109.1 270.0,144.9 369.0,167.1 468.0,194.0 468.0,226.8 369.0,195.1 270.0,164.8 171.0,126.4 121.5,98.9 91.8,85.6 72.0,85.0" fill="#DC2626" fill-opacity="0.12"/>
+<polyline points="72.0,85.0 91.8,85.2 121.5,93.4 171.0,117.8 270.0,154.9 369.0,181.1 468.0,210.4" fill="none" stroke="#DC2626" stroke-width="2.3"/>
+<circle cx="72.0" cy="85.0" r="3.8" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+<circle cx="91.8" cy="85.2" r="3.8" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+<circle cx="121.5" cy="93.4" r="3.8" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+<circle cx="171.0" cy="117.8" r="3.8" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+<circle cx="270.0" cy="154.9" r="3.8" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+<circle cx="369.0" cy="181.1" r="3.8" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+<circle cx="468.0" cy="210.4" r="3.8" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+<polyline points="72.0,323.4 91.8,322.9 121.5,314.5 171.0,288.5 270.0,251.1 369.0,226.7 468.0,198.7" fill="none" stroke="#0EA5E9" stroke-width="2.3" stroke-dasharray="5,3"/>
+<rect x="68.7" y="320.1" width="6.6" height="6.6" fill="#0EA5E9" stroke="#FFF" stroke-width="1"/>
+<rect x="88.5" y="319.6" width="6.6" height="6.6" fill="#0EA5E9" stroke="#FFF" stroke-width="1"/>
+<rect x="118.2" y="311.2" width="6.6" height="6.6" fill="#0EA5E9" stroke="#FFF" stroke-width="1"/>
+<rect x="167.7" y="285.2" width="6.6" height="6.6" fill="#0EA5E9" stroke="#FFF" stroke-width="1"/>
+<rect x="266.7" y="247.8" width="6.6" height="6.6" fill="#0EA5E9" stroke="#FFF" stroke-width="1"/>
+<rect x="365.7" y="223.4" width="6.6" height="6.6" fill="#0EA5E9" stroke="#FFF" stroke-width="1"/>
+<rect x="464.7" y="195.4" width="6.6" height="6.6" fill="#0EA5E9" stroke="#FFF" stroke-width="1"/>
+<polyline points="72.0,85.0 91.8,85.5 121.5,93.6 171.0,118.8 270.0,156.9 369.0,181.2 468.0,209.1" fill="none" stroke="#F97316" stroke-width="2.3" stroke-dasharray="5,3"/>
+<rect x="68.7" y="81.7" width="6.6" height="6.6" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+<rect x="88.5" y="82.2" width="6.6" height="6.6" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+<rect x="118.2" y="90.3" width="6.6" height="6.6" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+<rect x="167.7" y="115.5" width="6.6" height="6.6" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+<rect x="266.7" y="153.6" width="6.6" height="6.6" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+<rect x="365.7" y="177.9" width="6.6" height="6.6" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+<rect x="464.7" y="205.8" width="6.6" height="6.6" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+<line x1="55" y1="408" x2="77" y2="408" stroke="#1D4ED8" stroke-width="2.3"/>
+<text x="83" y="412" font-size="10.5" fill="#1E293B">重疊：舊任務 A</text>
+<line x1="210" y1="408" x2="232" y2="408" stroke="#DC2626" stroke-width="2.3"/>
+<text x="238" y="412" font-size="10.5" fill="#1E293B">重疊：新任務 B</text>
+<line x1="365" y1="408" x2="387" y2="408" stroke="#64748B" stroke-width="2.3" stroke-dasharray="4,3"/>
+<text x="393" y="412" font-size="10.5" fill="#1E293B">聯合訓練 A/B（0.764）</text>
+<line x1="55" y1="430" x2="77" y2="430" stroke="#0EA5E9" stroke-width="2.3" stroke-dasharray="4,2"/>
+<text x="83" y="434" font-size="10.5" fill="#1E293B">不重疊：舊任務 A</text>
+<line x1="210" y1="430" x2="232" y2="430" stroke="#F97316" stroke-width="2.3" stroke-dasharray="4,2"/>
+<text x="238" y="434" font-size="10.5" fill="#1E293B">不重疊：新任務 B</text>
+<text x="751.0" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#1E293B">(b) 舊任務 Brier 分數校正改善（越低越準確）</text>
+<rect x="556.0" y="75.0" width="390.0" height="270.0" fill="#FAFBFD" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="556.0" y1="335.4" x2="946.0" y2="335.4" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="548.0" y="339.4" text-anchor="end" font-size="10.5" fill="#475569">0.15</text>
+<line x1="556.0" y1="287.1" x2="946.0" y2="287.1" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="548.0" y="291.1" text-anchor="end" font-size="10.5" fill="#475569">0.20</text>
+<line x1="556.0" y1="238.9" x2="946.0" y2="238.9" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="548.0" y="242.9" text-anchor="end" font-size="10.5" fill="#475569">0.25</text>
+<line x1="556.0" y1="190.7" x2="946.0" y2="190.7" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="548.0" y="194.7" text-anchor="end" font-size="10.5" fill="#475569">0.30</text>
+<line x1="556.0" y1="142.5" x2="946.0" y2="142.5" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="548.0" y="146.5" text-anchor="end" font-size="10.5" fill="#475569">0.35</text>
+<line x1="556.0" y1="94.3" x2="946.0" y2="94.3" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="548.0" y="98.3" text-anchor="end" font-size="10.5" fill="#475569">0.40</text>
+<line x1="556.0" y1="75.0" x2="556.0" y2="345.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="556.0" y="362.0" text-anchor="middle" font-size="10.5" fill="#475569">0</text>
+<line x1="653.5" y1="75.0" x2="653.5" y2="345.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="653.5" y="362.0" text-anchor="middle" font-size="10.5" fill="#475569">500</text>
+<line x1="751.0" y1="75.0" x2="751.0" y2="345.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="751.0" y="362.0" text-anchor="middle" font-size="10.5" fill="#475569">1000</text>
+<line x1="848.5" y1="75.0" x2="848.5" y2="345.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="848.5" y="362.0" text-anchor="middle" font-size="10.5" fill="#475569">1500</text>
+<line x1="946.0" y1="75.0" x2="946.0" y2="345.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="946.0" y="362.0" text-anchor="middle" font-size="10.5" fill="#475569">2000</text>
+<text x="751.0" y="383.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">重播緩衝區樣本數（Replay Buffer Size）</text>
+<text x="506" y="210.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155" transform="rotate(-90 506 210.0)">舊任務 Brier 分數（Brier Score ↓）</text>
+<line x1="556.0" y1="330.8" x2="946.0" y2="330.8" stroke="#64748B" stroke-width="1.3" stroke-dasharray="5,4"/>
+<polyline points="556.0,122.6 575.5,143.2 604.8,171.3 653.5,210.6 751.0,269.3 848.5,308.1 946.0,334.5" fill="none" stroke="#0F766E" stroke-width="2.4"/>
+<circle cx="556.0" cy="122.6" r="3.8" fill="#0F766E" stroke="#FFF" stroke-width="1"/>
+<circle cx="575.5" cy="143.2" r="3.8" fill="#0F766E" stroke="#FFF" stroke-width="1"/>
+<circle cx="604.8" cy="171.3" r="3.8" fill="#0F766E" stroke="#FFF" stroke-width="1"/>
+<circle cx="653.5" cy="210.6" r="3.8" fill="#0F766E" stroke="#FFF" stroke-width="1"/>
+<circle cx="751.0" cy="269.3" r="3.8" fill="#0F766E" stroke="#FFF" stroke-width="1"/>
+<circle cx="848.5" cy="308.1" r="3.8" fill="#0F766E" stroke="#FFF" stroke-width="1"/>
+<circle cx="946.0" cy="334.5" r="3.8" fill="#0F766E" stroke="#FFF" stroke-width="1"/>
+<polyline points="556.0,121.2 575.5,141.4 604.8,168.7 653.5,208.3 751.0,266.5 848.5,305.7 946.0,332.9" fill="none" stroke="#7C3AED" stroke-width="2.4" stroke-dasharray="5,3"/>
+<circle cx="556.0" cy="121.2" r="3.8" fill="#7C3AED" stroke="#FFF" stroke-width="1"/>
+<circle cx="575.5" cy="141.4" r="3.8" fill="#7C3AED" stroke="#FFF" stroke-width="1"/>
+<circle cx="604.8" cy="168.7" r="3.8" fill="#7C3AED" stroke="#FFF" stroke-width="1"/>
+<circle cx="653.5" cy="208.3" r="3.8" fill="#7C3AED" stroke="#FFF" stroke-width="1"/>
+<circle cx="751.0" cy="266.5" r="3.8" fill="#7C3AED" stroke="#FFF" stroke-width="1"/>
+<circle cx="848.5" cy="305.7" r="3.8" fill="#7C3AED" stroke="#FFF" stroke-width="1"/>
+<circle cx="946.0" cy="332.9" r="3.8" fill="#7C3AED" stroke="#FFF" stroke-width="1"/>
+<text x="566.0" y="114.6" font-size="10.5" font-weight="700" fill="#0F766E">0.371</text>
+<text x="904.0" y="316.5" font-size="10.5" font-weight="700" fill="#0F766E">0.151</text>
+<line x1="550" y1="408" x2="572" y2="408" stroke="#0F766E" stroke-width="2.3"/>
+<text x="578" y="412" font-size="10.5" fill="#1E293B">重疊任務（Brier A）</text>
+<line x1="735" y1="408" x2="757" y2="408" stroke="#7C3AED" stroke-width="2.3" stroke-dasharray="5,3"/>
+<text x="763" y="412" font-size="10.5" fill="#1E293B">不重疊任務（Brier A）</text>
+<line x1="550" y1="430" x2="572" y2="430" stroke="#64748B" stroke-width="2.3" stroke-dasharray="4,3"/>
+<text x="578" y="434" font-size="10.5" fill="#1E293B">聯合訓練基準（0.155）</text>
+</svg>
